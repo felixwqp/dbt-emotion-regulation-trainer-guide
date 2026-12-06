@@ -2,7 +2,10 @@
 
 **Dialectical Behavior Therapy (DBT) Emotion Regulation: Comprehensive Bilingual Research & Professional Trainer Mastery Guide**
 
-一套围绕**辩证行为疗法（DBT）情绪调节体系**构建的学术级、临床级与实操级开源中文知识库。本项目通过多智能体协同深度研究（Multi-Agent Research Swarm），系统检索并交叉核验了中英文权威学术文献、临床随机对照试验（RCT）、神经影像学证据、Linehan 官方第二版技能手册、全球及华语区认证培训生态与刻意练习教学法，总计 **18 篇结构化 Markdown 专著级文档（逾 19.3 万纯中文字 / 41 万总字符）**，助力学习者从零系统掌握 DBT 情绪调节，并循序渐进成长为合规、胜任的专业培训师（DBT Skills Trainer）。
+> 🌐 **在线交互式学习网站（GitHub Pages 已上线）**：**[https://felixwqp.github.io/dbt-emotion-regulation-trainer-guide/](https://felixwqp.github.io/dbt-emotion-regulation-trainer-guide/)**  
+> 内含：Marsha Linehan 四幕生命故事与三位主角追剧微课（17讲）、实时 `SUDS 0–100` 情绪急救导航仪（配 4-6 秒动态呼吸球与 `12356` 危机守护）、本地持久化周度日记卡、8 关“周老师的棘手课堂”沉浸式闯关模拟器、11 组口诀解码、30 张两岸术语翻转闪卡及全库原稿在线阅读抽屉（支持晨曦/竹林/夜读三套护眼主题与离线 PWA）。
+
+一套围绕**辩证行为疗法（DBT）情绪调节体系**构建的学术级、临床级与实操级开源中文知识库与交互式研习网站。本项目通过多智能体协同深度研究（Multi-Agent Research Swarm），系统检索并交叉核验了中英文权威学术文献、临床随机对照试验（RCT）、神经影像学证据、Linehan 官方第二版技能手册、全球及华语区认证培训生态与刻意练习教学法，总计 **18 篇结构化 Markdown 专著级文档（逾 19.3 万纯中文字 / 41 万总字符）**，助力学习者从零系统掌握 DBT 情绪调节，并循序渐进成长为合规、胜任的专业培训师（DBT Skills Trainer）。
 
 ---
 

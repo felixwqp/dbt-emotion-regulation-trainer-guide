@@ -1,0 +1,23 @@
+{
+  "name": "DBT 情绪调节与专业培训师研习馆",
+  "short_name": "DBT研习馆",
+  "description": "深入浅出的辩证行为疗法（DBT）情绪调节交互式故事课程、实时情绪急救导航仪与专业 Trainer 闯关训练场",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#264D40",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

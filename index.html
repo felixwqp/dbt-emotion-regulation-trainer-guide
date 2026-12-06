@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dawn" data-fontsize="md" data-font-size="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#264D40" id="meta-theme-color" />
+  <meta name="description" content="深入浅出的辩证行为疗法（DBT）情绪调节交互式故事课程、30秒实时情绪急救导航仪、电子周度日记卡与专业 Trainer 课堂危机模拟器" />
+  <title>DBT 情绪调节与专业培训师研习馆 · 故事微课 · 实时急救 · Trainer 闯关</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('dbt_academy_v1_theme') || 'dawn';
+        var f = localStorage.getItem('dbt_academy_v1_fontsize') || 'md';
+        var root = document.documentElement;
+        root.setAttribute('data-theme', t);
+        root.setAttribute('data-fontsize', f);
+        root.setAttribute('data-font-size', f);
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    [hidden] { display: none !important; }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    [id] {
+      scroll-margin-top: 92px;
+    }
+    #app-toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%);
+      z-index: 2000;
+      padding: 0.72rem 1.25rem;
+      border-radius: 999px;
+      background: #1E3F35;
+      color: #FAF7F2;
+      font-size: 0.92rem;
+      font-weight: 600;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+      pointer-events: none;
+      max-width: 90vw;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <a href="#app-main" class="sr-only">跳转到正文内容</a>
+
+  <!-- ==================== 顶部固定导航栏 ==================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand" data-nav="home" aria-label="返回启程首页">
+        <img src="./icon.svg" alt="DBT 智慧心徽标" class="brand-logo" width="40" height="40" />
+        <div class="brand-copy">
+          <div class="brand-title">DBT 情绪调节研习馆</div>
+          <div class="brand-sub">故事微课 · 实时急救 · Trainer 养成</div>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <button type="button" class="nav-btn active" data-nav="home" aria-current="page">🌱 启程</button>
+        <button type="button" class="nav-btn" data-nav="skills">🌊 技能</button>
+        <button type="button" class="nav-btn" data-nav="sos">🚨 急救·日记</button>
+        <button type="button" class="nav-btn" data-nav="trainer">🎓 学院</button>
+        <button type="button" class="nav-btn" data-nav="dojo">🎭 闯关</button>
+        <button type="button" class="nav-btn" data-nav="library">📚 宝库</button>
+      </nav>
+
+      <div class="header-tools">
+        <button type="button" class="progress-pill" id="header-progress-pill" title="点击查看我的研习总进度">
+          已学 0/17
+        </button>
+        <button type="button" class="tool-btn" id="btn-open-search" aria-label="全局搜索 (⌘K 或 Ctrl+K)" title="全局检索微课、口诀、术语、闯关与原稿 (⌘K / Ctrl+K)">
+          🔍 <span>搜索</span>
+        </button>
+        <button type="button" class="tool-btn" id="btn-cycle-theme" aria-label="切换色彩主题" title="切换主题：晨曦暖米 / 禅意青绿 / 静谧夜读">
+          🌤️ <span id="theme-btn-text">晨曦</span>
+        </button>
+        <button type="button" class="tool-btn" id="btn-cycle-font" aria-label="切换阅读字号" title="切换字号：紧凑 / 标准 / 大字护眼">
+          🔤 <span id="font-btn-text">标准</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 主内容视图容器 ==================== -->
+  <main class="app-main" id="app-main">
+
+    <!-- ==================== 1. HOME：启程 · 故事与底层逻辑 ==================== -->
+    <section class="view-section active" id="view-home" data-view-panel="home" aria-labelledby="home-hero-title">
+      <div class="hero-card">
+        <span class="hero-badge">🌿 辩证行为疗法（DBT）全景故事化研习系统</span>
+        <h1 class="hero-title" id="home-hero-title">当情绪像三度烧伤一样疼，我们如何亲手盖起一座“值得活的人生”？</h1>
+        <p class="hero-lead">
+          1961 年，17 岁的少女 Marsha Linehan 在精神病院冰冷的禁闭室里绝望撞墙，却在谷底立下誓言：“只要我能活着走出这间地狱，我一定要回来把别人也带出去。”半个世纪后，她创立的 DBT 成为全球公认的情绪调节金标准。在这里，失控从不被审判为“矫情”——跟随林晓、陈默与苏晴、周老师三位主角的真实生活剧场，先学会稳住风暴，再一步步进阶为专业 DBT Trainer。
+        </p>
+        <div class="hero-actions">
+          <button type="button" class="btn-primary" data-jump-view="sos">🚨 30秒情绪急救</button>
+          <button type="button" class="btn-secondary" data-jump-skills="emotion-regulation">🎛️ 核心情绪调节课</button>
+          <button type="button" class="btn-ghost" data-jump-view="dojo">🎭 挑战课堂模拟器</button>
+        </div>
+        <div class="hero-stats" id="home-hero-stats" aria-live="polite">
+          <!-- 由 app.js 实时渲染：已学微课 X/17 · 闯关得分 X/800 · 日记卡打卡天数 -->
+        </div>
+        <p class="hero-safety-note">
+          🌿 非医疗心理健康教育定位 · 本馆内容不替代精神科诊疗；若遇急性自伤/自杀危机，请立即直拨全国统一心理援助热线 <a href="tel:12356"><strong>12356</strong></a>（或 <a href="tel:120">120</a> / <a href="tel:110">110</a>），你不必独自扛下风暴。
+        </p>
+      </div>
+
+      <!-- 第一次来？3 秒对号入座三栏轻卡片 -->
+      <div class="quick-entry-section" aria-label="第一次来快速导航">
+        <div class="quick-entry-heading">🧭 第一次来？不用从头读，3 秒对号入座：</div>
+        <div class="quick-entry-grid">
+          <button type="button" class="quick-entry-card" data-jump-view="sos">
+            <span class="qe-title">🔥 我此刻正难受</span>
+            <span class="qe-desc">胸口堵、脑子乱、快压不住火？免读长文，30 秒测痛苦温度，跟呼吸球紧急降温 →</span>
+          </button>
+          <button type="button" class="quick-entry-card" data-jump-skills="emotion-regulation">
+            <span class="qe-title">🌱 我想系统戒内耗</span>
+            <span class="qe-desc">总在讨好、反刍和深夜崩溃间打转？直奔 6 节王牌「情绪调节」故事微课 →</span>
+          </button>
+          <button type="button" class="quick-entry-card" data-jump-view="trainer">
+            <span class="qe-title">🎓 我想做专业讲师</span>
+            <span class="qe-desc">想把 DBT 带进课堂或咨询室？看清四大合规赛道、五阶路线与棘手课堂闯关 →</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Marsha Linehan 四幕起源故事时间轴 -->
+      <div id="home-origin-section">
+        <div class="section-header" id="origin-header-mount"></div>
+        <div class="origin-timeline" id="origin-timeline-mount"></div>
+        <div id="origin-quote-mount"></div>
+      </div>
+
+      <!-- 三位故事主角人物卡（支持点击追剧筛选 TA 的全部故事微课） -->
+      <div id="home-characters-section">
+        <div class="section-header">
+          <span class="section-eyebrow">三位同行主角 · 沉浸式追剧研习</span>
+          <h2 class="section-title">在他们的深夜崩溃与破局瞬间里，照见我们自己</h2>
+          <p class="section-desc">点击任意一位主角卡片，即可一键展开 TA 在全站 17 节微课中出演的全部故事剧单，点击任意剧集直达研习。</p>
+        </div>
+        <div class="character-grid" id="character-grid-mount"></div>
+        <div id="character-episodes-mount" hidden></div>
+      </div>
+
+      <!-- 5 节底层逻辑故事微课 -->
+      <div id="home-foundations-lessons">
+        <div class="section-header">
+          <span class="section-eyebrow">Part 1 · 底层逻辑五讲</span>
+          <h2 class="section-title">动手练技巧之前，先卸下“都是我的错”的羞耻枷锁</h2>
+          <p class="section-desc">每节微课 3–5 分钟：一句话本质 → 主角故事剧场 → 3 张秒懂比喻卡 → 正误避坑 → 科学深潜与万字原稿直读。</p>
+        </div>
+        <div class="pill-tabs" id="home-char-filter-tabs" role="tablist" aria-label="按故事主角筛选底层微课"></div>
+        <div class="lesson-list" id="foundations-lesson-list"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. SKILLS：技能 · 情绪调节与四大模块 ==================== -->
+    <section class="view-section" id="view-skills" data-view-panel="skills" aria-labelledby="skills-main-title" hidden>
+      <!-- 页内快捷锚点胶囊条 -->
+      <nav class="page-anchor-bar" aria-label="技能页章节快捷跳转">
+        <span class="anchor-bar-label">🧭 本页直达：</span>
+        <button type="button" class="anchor-chip" data-scroll-target="skills-modules-section">🎛️ 情绪调节与四大模块微课</button>
+        <button type="button" class="anchor-chip" data-scroll-target="skills-atlas-section">🗺️ 八大情绪速查图谱</button>
+        <button type="button" class="anchor-chip" data-scroll-target="skills-suds-intro">🚦 痛苦红绿灯总则</button>
+        <button type="button" class="anchor-chip" data-jump-view="sos">🚨 去 30 秒实时急救 →</button>
+      </nav>
+
+      <!-- SUDS 0-100 情绪急救红绿灯三区 -->
+      <div id="skills-suds-intro">
+        <div class="section-header" id="skills-suds-header"></div>
+        <div class="suds-zones-grid" id="suds-zones-mount"></div>
+      </div>
+
+      <!-- 四大模块与核心情绪调节 12 节微课 -->
+      <div id="skills-modules-section">
+        <div class="section-header">
+          <span class="section-eyebrow">Part 2 · 四大技能模块与情绪调节王牌核心</span>
+          <h2 class="section-title" id="skills-main-title">12 节实操故事微课：对症调用每一把救生船桨</h2>
+          <p class="section-desc">默认直奔 6 节「🎛️ 情绪调节」王牌核心课；也可随时点击「🌟 全部微课 (12)」展开全览，或切换正念、痛苦耐受、人际效能模块。</p>
+        </div>
+        <div class="pill-tabs" id="skills-module-tabs" role="tablist" aria-label="技能模块切换"></div>
+        <div id="skills-module-banner"></div>
+        <div class="lesson-list" id="skills-lesson-list"></div>
+      </div>
+
+      <!-- 八大情绪核查事实与相反行动速查图谱 -->
+      <div id="skills-atlas-section">
+        <div class="section-header">
+          <span class="section-eyebrow">临床实战速查图谱 · Check the Facts &amp; Opposite Action</span>
+          <h2 class="section-title">八大高频情绪「核查事实 vs. 相反行动」全景指南</h2>
+          <p class="section-desc">先分清情绪是否契合客观事实：不契合则做 100% 彻底的相反行动重塑杏仁核；契合则启动结构化问题解决。</p>
+        </div>
+        <div class="distinction-banner" id="shame-guilt-crown-banner"></div>
+        <div class="pill-tabs" id="atlas-filter-tabs" role="tablist" aria-label="按情绪筛选图谱"></div>
+        <div class="atlas-grid" id="emotion-atlas-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SOS：急救·日记 · 实时情绪急救与周度日记卡 ==================== -->
+    <section class="view-section" id="view-sos" data-view-panel="sos" aria-labelledby="sos-main-title" hidden>
+      <!-- 上半区：实时情绪急救导航仪 -->
+      <div id="sos-router-section">
+        <div class="section-header">
+          <span class="section-eyebrow">Interactive SOS Router · 30 秒当下自救导航</span>
+          <h2 class="section-title" id="sos-main-title">实时情绪急救导航仪：先测痛苦温度，再领专属行动处方</h2>
+          <p class="section-desc">先拉动滑块给此刻的难受程度打个分（0–100 分），再点选最贴切的情绪词：如果冲上 70 分红灯区，不用费脑想道理，先跟呼吸球把心率降下来；如果在可思考区，一步步帮你分清“该反向行动”还是“该解决真问题”。</p>
+        </div>
+
+        <div class="sos-panel" id="sos-panel-mount">
+          <!-- SUDS 滑块与分数状态徽章 -->
+          <div class="suds-slider-wrap">
+            <div>
+              <label for="sos-suds-range"><strong>第一步：此刻你的主观痛苦/激动程度（SUDS 0–100 分）是多少？</strong></label>
+              <p class="section-desc" id="sos-brain-hint">拖动滑块查看当前前额叶与杏仁核状态</p>
+            </div>
+            <div class="suds-score-badge" id="sos-score-badge">65 分 · 黄灯调节区</div>
+            <input type="range" id="sos-suds-range" class="suds-range" min="0" max="100" step="1" value="65" aria-label="主观痛苦度 SUDS 0 到 100 分滑块" />
+            <div class="pill-tabs" aria-label="快速预设痛苦分值">
+              <button type="button" class="pill-tab" data-suds-preset="20">🟢 20分 · 平稳蓄水</button>
+              <button type="button" class="pill-tab active" data-suds-preset="55">🟡 55分 · 情绪翻涌</button>
+              <button type="button" class="pill-tab" data-suds-preset="82">🔴 82分 · 濒临崩溃（触发红灯呼吸急救）</button>
+            </div>
+          </div>
+
+          <!-- 第二步：8 种情绪芯片 -->
+          <div>
+            <p><strong>第二步：点选此刻最接近你感受的情绪线索</strong></p>
+            <div class="emotion-chips" id="sos-emotion-chips" role="radiogroup" aria-label="当下主导情绪"></div>
+          </div>
+
+          <!-- 红灯生理急救卡 + 4秒吸6秒呼动态呼吸球（SUDS>=70 自动置顶展开，低于70也可手动唤出） -->
+          <div id="sos-red-emergency-mount"></div>
+
+          <!-- 核查事实提问与正反双路处方卡 -->
+          <div id="sos-factcheck-mount"></div>
+        </div>
+      </div>
+
+      <!-- 下半区：电子周度日记卡打卡器 -->
+      <div id="sos-diary-section">
+        <div class="section-header">
+          <span class="section-eyebrow">Persistent DBT Diary Card · 自动保存在本地浏览器</span>
+          <h2 class="section-title">电子周度 DBT 日记卡：把技能刻进日常神经回路</h2>
+          <p class="section-desc">Marsha Linehan 第一铁律：“绝不教授你自己都不在生活里使用的技能。”每天 1 分钟记录最高痛苦度与用过的技能，周末一键导出 Markdown 复盘日记。</p>
+        </div>
+
+        <div class="diary-panel" id="diary-panel-mount">
+          <div id="diary-week-stats"></div>
+          <div class="day-tabs" id="diary-day-tabs" role="tablist" aria-label="选择星期"></div>
+          <div id="diary-day-editor"></div>
+          <div>
+            <p><strong>今日调用过的 DBT 技能（点击勾选，自动保存）：</strong></p>
+            <div class="diary-skills-grid" id="diary-skills-grid"></div>
+          </div>
+          <div class="hero-actions">
+            <button type="button" class="btn-primary" id="btn-export-diary">📥 导出本周 Markdown 复盘日记</button>
+            <button type="button" class="btn-secondary" id="btn-copy-diary">📋 复制本周复盘 Markdown</button>
+            <button type="button" class="btn-ghost" id="btn-reset-diary">🗑️ 清空本周打卡</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. TRAINER：学院 · 成为专业 DBT Trainer ==================== -->
+    <section class="view-section" id="view-trainer" data-view-panel="trainer" aria-labelledby="trainer-main-title" hidden>
+      <!-- 页内快捷锚点胶囊条 -->
+      <nav class="page-anchor-bar" aria-label="学院页章节快捷跳转">
+        <span class="anchor-bar-label">🧭 学院直达：</span>
+        <button type="button" class="anchor-chip" data-scroll-target="trainer-tracks-section">🧭 四大合规赛道</button>
+        <button type="button" class="anchor-chip" data-scroll-target="trainer-roadmap-section">🪜 五阶路线与12月打卡</button>
+        <button type="button" class="anchor-chip" data-scroll-target="trainer-mastery-section">💎 行为法则与六级确认</button>
+        <button type="button" class="anchor-chip" data-scroll-target="trainer-session-section">⏱️ 150分钟课堂沙盘</button>
+        <button type="button" class="anchor-chip" data-scroll-target="trainer-cert-section">⚖️ 认证避坑与法规红线</button>
+      </nav>
+
+      <!-- 周老师蜕变引子 -->
+      <div id="trainer-hero-mount"></div>
+
+      <!-- A/B/C/D 四大赛道切换对比卡 -->
+      <div id="trainer-tracks-section">
+        <div class="section-header">
+          <span class="section-eyebrow">职业定位与合规赛道 · Four Career Tracks</span>
+          <h2 class="section-title" id="trainer-main-title">A / B / C / D 四大赛道全景对比：找到你的合规起点与天花板</h2>
+          <p class="section-desc">不同学历与执业牌照背景对应截然不同的业务边界与法规红线。先选对赛道，再投入金钱与时间深造。</p>
+        </div>
+        <div class="pill-tabs" id="trainer-track-tabs" role="tablist" aria-label="筛选讲师赛道"></div>
+        <div class="tracks-grid" id="trainer-tracks-grid"></div>
+      </div>
+
+      <!-- 五阶进化路线图 + Q1-Q4 12个月刻意练习打卡蓝图 -->
+      <div id="trainer-roadmap-section">
+        <div class="section-header">
+          <span class="section-eyebrow">五年进阶坐标与首年行动蓝图 · Stage 0 to Stage 4</span>
+          <h2 class="section-title">五阶进化路线图 &amp; 12 个月刻意练习可打卡蓝图</h2>
+          <p class="section-desc">不靠“三天速成拿证”噱头：从第 1 步连续 90 天先拿技能救自己（“先吃自己做的菜”），到跟组做副带领、打磨真实带组录像达到国际专业盲审高标准（DBT-ACS ≥ 4.0 分），一步一脚印长成让人安心的引路人。</p>
+        </div>
+        <div class="stages-timeline" id="trainer-stages-mount"></div>
+
+        <div class="section-header">
+          <span class="section-eyebrow">Deliberate Practice Blueprint · 勾选保存你的进阶里程碑</span>
+          <h3 class="section-title">Q1 – Q4 首年 12 个月刻意练习打卡清单</h3>
+        </div>
+        <div class="keypoints-grid" id="trainer-12month-mount"></div>
+      </div>
+
+      <!-- 新手讲师内功双宝典：5大行为法则 + 六级确认正反话术阶梯 -->
+      <div id="trainer-mastery-section">
+        <div class="section-header">
+          <span class="section-eyebrow">新手讲师内功心法 · Behavioral Science &amp; Validation</span>
+          <h2 class="section-title">内功双宝典（上）：五大行为主义底层法则</h2>
+          <p class="section-desc">不懂行为强化原理的讲师，常在课堂上无意间“惩罚了认真交作业的人、强化了情绪失控”。</p>
+        </div>
+        <div class="keypoints-grid" id="trainer-behavioral-mount"></div>
+
+        <div class="section-header">
+          <span class="section-eyebrow">Validation Levels V1–V6 · 先关掉杏仁核警报，再谈改变</span>
+          <h2 class="section-title">内功双宝典（下）：Level 1–6 六级确认正反话术对照阶梯</h2>
+          <p class="section-desc">确认（Validation）不是赞同错误行为，而是精准看见痛苦背后的合理金核。对比以下“踩雷无效化”与“高手确认示范”。</p>
+        </div>
+        <div class="validation-list" id="trainer-validation-mount"></div>
+      </div>
+
+      <!-- 150 分钟标准团体课时间轴沙盘 -->
+      <div id="trainer-session-section">
+        <div class="section-header">
+          <span class="section-eyebrow">150-Minute Standard Skills Group · 双带领者黄金配比</span>
+          <h2 class="section-title">150 分钟标准 DBT 技能团体课时间轴沙盘</h2>
+          <p class="section-desc">点击上方比例时间条的任意阶段可高亮定位对应职责，掌握主带领（Leader）与副带领（Co-Leader）的丝滑配合。</p>
+        </div>
+        <div class="session-bar" id="trainer-session-bar" role="tablist" aria-label="150分钟课堂阶段比例条"></div>
+        <div id="trainer-timeline-mount"></div>
+      </div>
+
+      <!-- 国际/华语认证指南、选课避坑五条 & 精神卫生法合规与 12356 热线 -->
+      <div id="trainer-cert-section">
+        <div class="section-header">
+          <span class="section-eyebrow">权威受训导航 · 防割韭菜避坑与法律伦理红线</span>
+          <h2 class="section-title">国际与华语认证坐标系、选课五避坑 &amp;《精神卫生法》生命线</h2>
+          <p class="section-desc">认清“受训完课证明（Trained）”与“独立委员会认证（Certified）”的本质区别，守住助人者与受助者的共同安全底线。</p>
+        </div>
+        <div id="trainer-cert-legal-mount"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. DOJO：闯关 · 周老师的棘手课堂模拟器 ==================== -->
+    <section class="view-section" id="view-dojo" data-view-panel="dojo" aria-labelledby="dojo-main-title" hidden>
+      <div class="section-header">
+        <span class="section-eyebrow">Interactive Trainer Dojo · 8 大真实课堂高危阻抗实战</span>
+        <h2 class="section-title" id="dojo-main-title">周老师的棘手课堂模拟器：在安全沙盘里练出“零防卫辩证本能”</h2>
+        <p class="section-desc">直面 8 大真实课堂突发挑战：摔笔质疑“怪我玻璃心”、连续三周交白卷、丧亲强颜欢笑误用相反行动、当众展示自伤细节、拍桌争辩“全盘接纳是不是认命”、超时吐槽变茶话会、闭眼正念突发创伤闪回、入营访谈惊现昨晚吞药求救……选出你的第一反应，看看能拿多少分（满分 800 分）！</p>
+      </div>
+      <div class="dojo-arena" id="dojo-arena-mount"></div>
+    </section>
+
+    <!-- ==================== 6. LIBRARY：宝库 · 口诀解码、两岸闪卡与 17 篇原稿库 ==================== -->
+    <section class="view-section" id="view-library" data-view-panel="library" aria-labelledby="library-main-title" hidden>
+      <!-- 11 组黄金口诀交互解码器 -->
+      <div id="library-acronyms">
+        <div class="section-header">
+          <span class="section-eyebrow">Acronym Decoder · 危机时刻背得出来才用得出来</span>
+          <h2 class="section-title" id="library-main-title">11 组 DBT 黄金口诀交互解码器</h2>
+          <p class="section-desc">点击任意首字母缩略词胶囊（TIPP / STOP / DEAR MAN / GIVE / FAST / ABC / PLEASE 等），逐字母拆解中英精义与调用时机。</p>
+        </div>
+        <div class="acronym-selector" id="acronym-selector-mount" role="tablist" aria-label="11组黄金口诀选择"></div>
+        <div id="acronym-detail-mount"></div>
+      </div>
+
+      <!-- 30 张两岸核心术语闪卡 -->
+      <div id="library-flashcards">
+        <div class="section-header">
+          <span class="section-eyebrow">Bilingual &amp; Cross-Strait Terminology · 30 张核心概念卡</span>
+          <h2 class="section-title">两岸核心术语对照与秒懂闪卡（30 张）</h2>
+          <p class="section-desc">一次打通英文原词、大陆标准译名与台湾张老师文化译名差异；点击任意卡片即可翻转/展开一线教学与生活微贴士。</p>
+        </div>
+        <div class="pill-tabs" id="flashcard-category-tabs" role="tablist" aria-label="术语分类筛选"></div>
+        <div class="suds-slider-wrap">
+          <input type="search" id="flashcard-search-input" class="search-input" placeholder="🔎 输入英文、大陆译名、台湾译名或生活白话实时过滤（如：Validation / 确认 / 核对 / 相反行动）..." aria-label="筛选术语闪卡" />
+          <div class="hero-actions">
+            <span id="flashcard-count-label">当前展示 30 / 30 张术语卡</span>
+            <button type="button" class="btn-ghost" id="btn-flip-all-cards">💡 全部展开贴士</button>
+          </div>
+        </div>
+        <div class="flashcard-grid" id="flashcard-grid-mount"></div>
+      </div>
+
+      <!-- Top 10 必读经典书单与译本避坑指南 -->
+      <div id="library-books">
+        <div class="section-header">
+          <span class="section-eyebrow">Essential Reading List · 原典圣经与简体/繁中译本对照</span>
+          <h2 class="section-title">Top 10 必读经典书单与译本避坑指南</h2>
+          <p class="section-desc">从零门槛自传与自助读物，到培训师案头必备的第二版手册、行为链分析专著与过度控制 RO-DBT 拓展。</p>
+        </div>
+        <div class="reports-grid" id="books-grid-mount"></div>
+      </div>
+
+      <!-- 全库 17 篇深度 Markdown 原稿直通车 -->
+      <div id="library-reports">
+        <div class="section-header">
+          <span class="section-eyebrow">Full 135,000+ Words Research Archive · 17 篇循证研究原稿</span>
+          <h2 class="section-title">全库 17 篇深度 Markdown 原稿在线深读直通车</h2>
+          <p class="section-desc">本研习馆背后的全部学术综述、临床 RCT 数据、神经影像机制、认证政策与教案原稿均可在此一键滑出抽屉在线精读。</p>
+        </div>
+        <div class="pill-tabs" id="reports-folder-tabs" role="tablist" aria-label="按专题目录筛选研究原稿"></div>
+        <div class="reports-grid" id="reports-grid-mount"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 页脚与心理危机援助生命线 ==================== -->
+  <footer class="site-footer">
+    <div class="crisis-bar" role="region" aria-label="心理援助与医疗边界声明">
+      <strong>🆘 温暖生命守望 · 全国统一心理援助热线：<a href="tel:12356">12356</a></strong>
+      <p>
+        本研习馆旨在提供循证辩证行为疗法（DBT）心理健康科普与专业培训师教学训练参考，不构成医疗诊断、精神科医嘱或临床个体心理治疗。若您或身边的人正经历剧烈自伤冲动、自杀意念或急性精神危机，请立即点击拨打全国统一心理援助热线 <a href="tel:12356"><strong>12356</strong></a>（或紧急电话 <a href="tel:110"><strong>110</strong></a> / <a href="tel:120"><strong>120</strong></a>），或前往就近精神专科医院 24 小时急诊寻求专业守护。你不必独自扛下这场风暴。
+      </p>
+    </div>
+
+    <div class="header-inner">
+      <div>
+        <strong>DBT 情绪调节与专业培训师研习馆</strong>
+        <p class="section-desc">致敬 Marsha M. Linehan 教授 · “在接纳与改变之间，共建值得活的人生”</p>
+      </div>
+      <div class="hero-actions">
+        <a href="https://github.com/felixwqp/dbt-emotion-regulation-trainer-guide" target="_blank" rel="noopener noreferrer" class="btn-ghost">↗ GitHub 开源知识库</a>
+        <button type="button" class="btn-ghost" id="btn-reset-all-progress">🔄 重置本地学习记录</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 移动端底部固定导航栏 ==================== -->
+  <nav class="mobile-bottom-nav" aria-label="移动端底部主导航">
+    <button type="button" class="nav-btn active" data-nav="home" aria-current="page">🌱<span>启程</span></button>
+    <button type="button" class="nav-btn" data-nav="skills">🌊<span>技能</span></button>
+    <button type="button" class="nav-btn" data-nav="sos">🚨<span>急救</span></button>
+    <button type="button" class="nav-btn" data-nav="trainer">🎓<span>学院</span></button>
+    <button type="button" class="nav-btn" data-nav="dojo">🎭<span>闯关</span></button>
+    <button type="button" class="nav-btn" data-nav="library">📚<span>宝库</span></button>
+  </nav>
+
+  <!-- ==================== 全局搜索弹窗（⌘K / Ctrl+K） ==================== -->
+  <div class="modal-backdrop" id="search-backdrop" aria-hidden="true">
+    <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+      <div class="reader-header">
+        <strong id="search-modal-title">🔍 全站瞬时检索（微课 · 情绪 · 口诀 · 术语 · 闯关 · 原稿）</strong>
+        <button type="button" class="tool-btn" id="btn-close-search" aria-label="关闭搜索弹窗">✕ ESC</button>
+      </div>
+      <div>
+        <input type="search" id="global-search-input" class="search-input" placeholder="输入关键词即刻检索，例如：TIPP、核查事实、羞耻、DEAR MAN、确认、12356、林晓..." autocomplete="off" aria-label="全站搜索关键词" />
+      </div>
+      <div class="search-results" id="global-search-results" role="region" aria-label="搜索结果列表"></div>
+    </div>
+  </div>
+
+  <!-- ==================== 右侧原稿在线深读抽屉 ==================== -->
+  <div class="modal-backdrop" id="reader-backdrop" aria-hidden="true">
+    <aside class="reader-drawer" id="reader-drawer" role="dialog" aria-modal="true" aria-labelledby="reader-doc-title">
+      <div class="reader-header">
+        <div>
+          <span class="section-eyebrow" id="reader-doc-folder">深度研究原稿在线深读</span>
+          <h3 id="reader-doc-title">正在加载原稿...</h3>
+        </div>
+        <div class="header-tools">
+          <a href="https://github.com/felixwqp/dbt-emotion-regulation-trainer-guide" target="_blank" rel="noopener noreferrer" class="btn-ghost" id="reader-github-link">↗ 在 GitHub 查看源文档</a>
+          <button type="button" class="tool-btn" id="btn-close-reader" aria-label="关闭原稿阅读抽屉">✕ 关闭</button>
+        </div>
+      </div>
+      <div class="reader-body" id="reader-body"></div>
+    </aside>
+  </div>
+
+  <!-- 轻提示 Toast -->
+  <div id="app-toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- ==================== 四份故事化核心数据 + 主交互引擎 ==================== -->
+  <script src="./assets/data/part1-foundations.js"></script>
+  <script src="./assets/data/part2-skills.js"></script>
+  <script src="./assets/data/part3-trainer.js"></script>
+  <script src="./assets/data/part4-toolkit.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
